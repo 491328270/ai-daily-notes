@@ -3305,3 +3305,7 @@ AI模型发布硬信息记录：模型名、发布日期、参数、上下文、
 ## Stable Audio 3.0 Sculptro塑造样本第三名，11月5日
 
 发布了什么：完美的军鼓。Sculptro让制作人用Stable Audio 3.0继续塑造样本，只改变不起作用的部分，在ADE Lab黑客马拉松获得第三名。参数/上下文/价格/跑分：未公布。对比上一代：未公布。谁能用：未公布。
+
+## Stable Audio Generative Gallery获胜，11月3日
+
+发布了什么：认识一下我们的获胜者。Generative Gallery将Stable Audio与视觉艺术联系起来，48小时内从零构建。参数/上下文/价格/跑分：未公布。对比上一代：未公布。谁能用：未公布。
