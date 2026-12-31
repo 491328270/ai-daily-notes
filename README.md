@@ -2695,3 +2695,20 @@ AI模型发布硬信息记录：模型名、发布日期、参数、上下文、
 对比上一代：差异未公布。
 
 谁能用：Luma Build用户。
+
+
+## Pika MCP，12月22日
+
+发布了什么：Pika新模型除在Pika和Pika API Club使用外，也可通过Pika MCP使用，让智能体具备创作能力；新模型包括HappyWan4K、Seedance 2.6、Muse Video 2、Tripo H3.5、Seed 3D 3.0和Meshy 7.5。
+
+参数：未公布。
+
+上下文：未公布。
+
+价格：未公布。
+
+跑分：未公布。
+
+对比上一代：差异未公布。
+
+谁能用：Pika用户与智能体开发者。
