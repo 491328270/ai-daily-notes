@@ -3196,3 +3196,8 @@ AI模型发布硬信息记录：模型名、发布日期、参数、上下文、
 ## nuAmple基于North企业级RAG，12月27日
 
 发布了什么：nuAmple是基于North的企业级RAG应用，使用Command A Reasoning、Cohere Labs的T5Gemma、Embed和Rerank。参数：未公布。上下文：未公布。价格：未公布。跑分：未公布。对比上一代：未公布。谁能用：未公布。
+
+
+## Cohere Transcribe 2微调自己数据，12月27日
+
+发布了什么：Transcribe 2在微调时可借助axolotl，在自己的数据上进行微调。参数：未公布。上下文：未公布。价格：未公布。跑分：未公布。对比上一代：未公布。谁能用：未公布。
