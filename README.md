@@ -2780,3 +2780,20 @@ AI模型发布硬信息记录：模型名、发布日期、参数、上下文、
 对比上一代：未公布。
 
 谁能用：CLI编码会话用户。
+
+
+## Replit一键导入Artifacts，12月24日
+
+发布了什么：现在也可以一键导入Claude Artifacts；Replit Desktop可从Claude Code和Codex导入技能、项目文件夹、远程MCP服务器和聊天记录。
+
+参数：未公布。
+
+上下文：未公布。
+
+价格：未公布。
+
+跑分：未公布。
+
+对比上一代：未公布。
+
+谁能用：Replit Desktop用户。
