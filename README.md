@@ -2865,3 +2865,20 @@ AI模型发布硬信息记录：模型名、发布日期、参数、上下文、
 对比上一代：未公布。
 
 谁能用：WorkBuddy用户。
+
+
+## MiniMax M4登陆Modal，12月19日
+
+发布了什么：面向规模化应用打造的前沿智能，MiniMax M4现已登陆Modal，为开发者提供更高效的方式，利用3T级智能构建应用；M4已在Model APIs上线，原生支持视觉能力。
+
+参数：总2.74万亿MoE、每token激活660亿。
+
+上下文：100万token。
+
+价格：输出成本仅为Claude Opus 5的13%。
+
+跑分：Artificial Analysis智能指数超越Claude Opus 5。
+
+对比上一代：未公布。
+
+谁能用：Modal开发者。
