@@ -3171,3 +3171,8 @@ AI模型发布硬信息记录：模型名、发布日期、参数、上下文、
 ## Cohere Transcribe 2服务器GPU原生支持，12月27日
 
 发布了什么：服务器GPU原生支持vLLM、SGLang和llama.cpp，提供FP8/NVFP4量化。参数：未公布。上下文：未公布。价格：未公布。跑分：未公布。对比上一代：未公布。谁能用：未公布。
+
+
+## Cohere Transcribe 2托管API多平台，12月27日
+
+发布了什么：托管API覆盖Cohere、Modal、OpenRouter、DeepInfra、Fireworks和fal；支持流式，实时音频流转录。参数：未公布。上下文：未公布。价格：未公布。跑分：未公布。对比上一代：未公布。谁能用：未公布。
