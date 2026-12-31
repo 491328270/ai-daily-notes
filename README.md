@@ -2661,3 +2661,20 @@ AI模型发布硬信息记录：模型名、发布日期、参数、上下文、
 对比上一代：差异未公布。
 
 谁能用：Runway用户。
+
+
+## Runway Character Voices，12月16日
+
+发布了什么：Runway推出Character Voices，在Runway Characters中可为角色赋予声音。
+
+参数：未公布。
+
+上下文：未公布。
+
+价格：未公布。
+
+跑分：未公布。
+
+对比上一代：差异未公布。
+
+谁能用：Runway Characters用户。
