@@ -374,3 +374,8 @@
 ## Mistral 5 / Vibe新框架，12月24日
 
 发布了什么：Mistral 5发布一周后，Vibe编程智能体换新运行框架，模型本身没换。参数/上下文/价格：未公布。跑分（Artificial Analysis Coding Agent Index）：Nano 31→42，Flash 43→47。对比上一版：同一模型只换框架，Nano涨11分，Flash涨4分。谁能用：用Vibe写代码的人更新框架即可，Nano档涨幅最明显。
+
+
+## AlphaGenome Atlas，12月24日
+
+发布了什么：DNA变异预测图谱，覆盖90亿种单字母DNA变异的影响预测，可与Antigravity结合给研究排序。参数/上下文/价格/跑分：未公布。对比上一代：未公布上一代数据，本次公开规模为90亿种变异。谁能用：做基因组研究的人，用它先筛变异再做实验验证。
